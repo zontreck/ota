@@ -1,7 +1,7 @@
 {
   "version": 2,
   "full": {
-    "location_ota": "https://github.com/zontreck/ota/releases/download/2026111801/akita-2026111801-a732173-magisk-v31.1.zip",
-    "location_csig": "https://github.com/zontreck/ota/releases/download/2026111801/akita-2026111801-a732173-magisk-v31.1.zip.csig"
+    "location_ota": "https://github.com/zontreck/ota/releases/download/2026113001/akita-2026113001-1ba3d19-magisk-v31.1.zip",
+    "location_csig": "https://github.com/zontreck/ota/releases/download/2026113001/akita-2026113001-1ba3d19-magisk-v31.1.zip.csig"
   }
 }
